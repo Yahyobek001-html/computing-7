@@ -1,5 +1,7 @@
 # Computing Tests — Grade 7
 
+Live site: **https://yahyobek001-html.github.io/computing-7/**
+
 A static revision-quiz site built from the Grade 7 Computing term presentation.
 No build step is required to run it: open `index.html` through any static web server
 (the app loads `data/*.json`, so `file://` will not work).
