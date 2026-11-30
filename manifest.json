@@ -1,0 +1,13 @@
+{
+  "name": "Computing Tests — Grade 7",
+  "short_name": "Computing 7",
+  "description": "Grade 7 Computing revision tests built from the term presentation.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fc",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

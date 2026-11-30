@@ -1,0 +1,134 @@
+[
+  {
+    "q": "An AND gate outputs 1 only when…",
+    "a": "both inputs are 1",
+    "w": [
+      "at least one input is 1",
+      "both inputs are 0",
+      "the inputs are different"
+    ],
+    "e": "AND requires both inputs to be true.",
+    "p": 35
+  },
+  {
+    "q": "An OR gate outputs 1 when…",
+    "a": "at least one input is 1",
+    "w": [
+      "both inputs are 1 only",
+      "both inputs are 0",
+      "the inputs are equal"
+    ],
+    "e": "OR is true if either input is true.",
+    "p": 35
+  },
+  {
+    "q": "A NOT gate…",
+    "a": "inverts its input",
+    "w": [
+      "adds two inputs",
+      "compares two inputs",
+      "stores a bit"
+    ],
+    "e": "NOT turns 1 into 0 and 0 into 1.",
+    "p": 35
+  },
+  {
+    "q": "NAND is…",
+    "a": "NOT AND",
+    "w": [
+      "NOT OR",
+      "AND OR",
+      "NOT NOT"
+    ],
+    "e": "NAND is the inverse of AND.",
+    "p": 35
+  },
+  {
+    "q": "NOR is…",
+    "a": "NOT OR",
+    "w": [
+      "NOT AND",
+      "OR AND",
+      "NAND NOT"
+    ],
+    "e": "NOR is the inverse of OR.",
+    "p": 35
+  },
+  {
+    "q": "What is the truth table output for AND with inputs (0,0), (0,1), (1,0), (1,1)?",
+    "a": "0, 0, 0, 1",
+    "w": [
+      "0, 1, 1, 1",
+      "1, 0, 0, 0",
+      "1, 1, 0, 0"
+    ],
+    "e": "AND is 1 only for (1,1).",
+    "p": 35
+  },
+  {
+    "q": "What is the truth table output for OR with inputs (0,0), (0,1), (1,0), (1,1)?",
+    "a": "0, 1, 1, 1",
+    "w": [
+      "0, 0, 0, 1",
+      "1, 0, 1, 0",
+      "0, 0, 1, 1"
+    ],
+    "e": "OR is 1 unless both inputs are 0.",
+    "p": 35
+  },
+  {
+    "q": "A NOT gate with input 1 outputs…",
+    "a": "0",
+    "w": [
+      "1",
+      "2",
+      "10"
+    ],
+    "e": "NOT inverts the input.",
+    "p": 35
+  },
+  {
+    "q": "Which gate is the inverse of AND?",
+    "a": "NAND",
+    "w": [
+      "NOR",
+      "OR",
+      "NOT"
+    ],
+    "e": "NAND means NOT AND.",
+    "p": 35
+  },
+  {
+    "q": "If A = 1 and B = 0, what is A AND B?",
+    "a": "0",
+    "w": [
+      "1",
+      "2",
+      "Undefined"
+    ],
+    "e": "AND needs both inputs to be 1.",
+    "p": 35
+  },
+  {
+    "q": "If A = 1 and B = 0, what is A OR B?",
+    "a": "1",
+    "w": [
+      "0",
+      "2",
+      "Undefined"
+    ],
+    "e": "OR is 1 when either input is 1.",
+    "p": 35
+  },
+  {
+    "q": "A logic circuit combines gates to…",
+    "a": "process Boolean expressions",
+    "w": [
+      "store files",
+      "connect to the internet",
+      "convert sound"
+    ],
+    "e": "Circuits implement Boolean logic.",
+    "p": 36
+  }
+]

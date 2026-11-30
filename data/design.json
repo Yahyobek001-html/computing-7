@@ -1,0 +1,134 @@
+[
+  {
+    "q": "Which factors are considered when improving the design of digital devices?",
+    "a": "User experience, accessibility, ergonomics and emerging technologies",
+    "w": [
+      "Cost, colour, weight and brand",
+      "Speed, storage, RAM and CPU",
+      "Bits, bytes, nibbles and KB"
+    ],
+    "e": "These are the four design factors from the lesson.",
+    "p": 31
+  },
+  {
+    "q": "User experience means…",
+    "a": "the ease of use and enjoyment for the user",
+    "w": [
+      "the price of the device",
+      "the number of ports",
+      "the size of the screen"
+    ],
+    "e": "Good UX means the system is easy and pleasant to use.",
+    "p": 31
+  },
+  {
+    "q": "Accessibility means…",
+    "a": "ensuring the device can be used by people with disabilities",
+    "w": [
+      "making the device cheaper",
+      "making the processor faster",
+      "adding more storage"
+    ],
+    "e": "Accessibility removes barriers for users with disabilities.",
+    "p": 31
+  },
+  {
+    "q": "Which is an example of an accessibility feature?",
+    "a": "Adjustable text size and colour options",
+    "w": [
+      "A faster processor",
+      "A larger hard drive",
+      "A quieter fan"
+    ],
+    "e": "Readable text and colour options help users with visual needs.",
+    "p": 31
+  },
+  {
+    "q": "Ergonomics is…",
+    "a": "designing the device to fit the human body comfortably",
+    "w": [
+      "making the device colourful",
+      "connecting the device to the internet",
+      "writing the device software"
+    ],
+    "e": "Ergonomics is about physical comfort and fit.",
+    "p": 31
+  },
+  {
+    "q": "Which question relates to ergonomics?",
+    "a": "Is the size appropriate and are the physical inputs suitable?",
+    "w": [
+      "How many users are online?",
+      "Which protocol is used?",
+      "How many bits are in a byte?"
+    ],
+    "e": "Ergonomics checks physical fit and suitability.",
+    "p": 31
+  },
+  {
+    "q": "'Emerging technologies' in design means…",
+    "a": "incorporating new technologies into the device",
+    "w": [
+      "using only old technology",
+      "ignoring new ideas",
+      "removing existing features"
+    ],
+    "e": "Designers add new technology to improve devices.",
+    "p": 31
+  },
+  {
+    "q": "What is a prototype?",
+    "a": "The first or an early version of a product used to test a concept",
+    "w": [
+      "The final mass-produced product",
+      "A type of network",
+      "A storage unit"
+    ],
+    "e": "Prototypes test ideas before full production.",
+    "p": 32
+  },
+  {
+    "q": "Why are prototypes made?",
+    "a": "To test and evaluate a concept before full production",
+    "w": [
+      "To sell immediately",
+      "To replace all testing",
+      "To increase the price"
+    ],
+    "e": "A prototype lets designers check whether the concept works.",
+    "p": 32
+  },
+  {
+    "q": "A prototype is evaluated against…",
+    "a": "user experience, accessibility, ergonomics and emerging technology requirements",
+    "w": [
+      "only its colour",
+      "only its price",
+      "only its speed"
+    ],
+    "e": "All four design factors are used in evaluation.",
+    "p": 32
+  },
+  {
+    "q": "Why does the design of digital devices keep changing?",
+    "a": "New technologies and changing user needs",
+    "w": [
+      "Because old devices stop working",
+      "Because designs are random",
+      "Because batteries are removed"
+    ],
+    "e": "Technology and user expectations keep evolving.",
+    "p": 30
+  },
+  {
+    "q": "Which is a user-experience question?",
+    "a": "Is the system intuitive and are there suitable instructions?",
+    "w": [
+      "How much does the network cost?",
+      "How many bits are in a nibble?",
+      "What is a parity bit?"
+    ],
+    "e": "UX asks whether new users can understand the system.",
+    "p": 31
+  }
+]

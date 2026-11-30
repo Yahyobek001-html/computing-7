@@ -1,0 +1,329 @@
+{
+  "books": {
+    "systems": {
+      "title": "Computer Systems"
+    },
+    "industry": {
+      "title": "Industry & Code"
+    },
+    "data": {
+      "title": "Data & Logic"
+    },
+    "networks": {
+      "title": "Networks"
+    },
+    "modelling": {
+      "title": "Modelling"
+    }
+  },
+  "topics": [
+    {
+      "id": "os",
+      "unit": "systems",
+      "title": "Operating systems",
+      "code": "9CS.02",
+      "slides": [
+        4,
+        7
+      ],
+      "count": 12,
+      "notes": [
+        "An operating system (OS) manages hardware and software and provides an interface between the user and the computer.",
+        "A GUI uses windows, icons, menus and a pointer (WIMP), e.g. Windows, Linux, Android, macOS and iOS.",
+        "A CLI uses typed text commands, e.g. UNIX and MS-DOS.",
+        "An NLI uses human language and gestures, e.g. Siri, Alexa, Google Assistant and Cortana.",
+        "A device is useless without its OS because the OS controls its hardware."
+      ]
+    },
+    {
+      "id": "utility",
+      "unit": "systems",
+      "title": "Utility programs",
+      "code": "9CS.03 / 8CS.02",
+      "slides": [
+        7,
+        9
+      ],
+      "count": 12,
+      "notes": [
+        "Utility programs are system software designed to maintain the computer and perform housekeeping tasks.",
+        "They differ from application software, which helps users perform personal tasks.",
+        "Examples: antivirus, backup, compression, disk cleanup, defragmentation, disk management, registry cleaner.",
+        "Defragmentation reorganises files into contiguous sections so data can be read faster.",
+        "Drivers are utility programs that let the OS communicate with hardware."
+      ]
+    },
+    {
+      "id": "fde",
+      "unit": "systems",
+      "title": "Instructions and the FDE cycle",
+      "code": "9CS.08 / 9CS.09",
+      "slides": [
+        10,
+        11
+      ],
+      "count": 10,
+      "notes": [
+        "Programs are stored as lists of instructions that the processor runs one at a time.",
+        "Fetch: the computer gets the instruction from memory (RAM).",
+        "Decode: the computer works out what the instruction means.",
+        "Execute: the computer carries out the decoded instruction.",
+        "Binary instructions are machine code; short names like ADD are mnemonics."
+      ]
+    },
+    {
+      "id": "design",
+      "unit": "systems",
+      "title": "Designing digital devices",
+      "code": "9CS.01",
+      "slides": [
+        29,
+        32
+      ],
+      "count": 12,
+      "notes": [
+        "Digital devices are judged on user experience, accessibility, ergonomics and emerging technology.",
+        "User experience: how easy and enjoyable the device is to use.",
+        "Accessibility: can people with disabilities use it, e.g. text size, colours, audio output?",
+        "Ergonomics: does the device fit the human body comfortably?",
+        "A prototype is an early version of a product, built to test a concept."
+      ]
+    },
+    {
+      "id": "industry40",
+      "unit": "industry",
+      "title": "Computerisation and Industry 4.0",
+      "code": "9CS.11",
+      "slides": [
+        12,
+        16
+      ],
+      "count": 17,
+      "notes": [
+        "Automation means a system operating without human interaction.",
+        "Traditional manufacturing: labour-intensive, manual, limited automation, slower.",
+        "Computerised manufacturing: more efficient, better quality control, lower costs, flexible designs.",
+        "Industry 1.0 mechanisation, 2.0 mass production, 3.0 automation, 4.0 smart manufacturing.",
+        "Industry 4.0 uses robots, sensors, IoT, AI and data analytics.",
+        "Benefits: speed, precision, continuous work. Risks: job losses, hacking, high cost, downtime."
+      ]
+    },
+    {
+      "id": "ml",
+      "unit": "industry",
+      "title": "Machine learning",
+      "code": "9CS.10",
+      "slides": [
+        16,
+        18
+      ],
+      "count": 10,
+      "notes": [
+        "Machine learning is when a program automatically adapts its own processes or data.",
+        "Machines learn by example: storing steps and changing based on experience.",
+        "A machine learns to improve performance and respond to changes in data.",
+        "Examples: image and voice recognition, NLP, predictive text, facial recognition, game AI.",
+        "Recognising food from photos is an image-recognition use of machine learning."
+      ]
+    },
+    {
+      "id": "translators",
+      "unit": "industry",
+      "title": "Compilers and interpreters",
+      "code": "9CS.04",
+      "slides": [
+        19,
+        23
+      ],
+      "count": 12,
+      "notes": [
+        "Translators convert high- or low-level language programs into machine code.",
+        "A compiler translates the whole program before execution.",
+        "An interpreter translates and executes code line by line.",
+        "Compiled programs run faster and can be run independently.",
+        "Interpreters must be present to run the program; errors are reported line by line.",
+        "C++ is usually compiled; Python is usually interpreted."
+      ]
+    },
+    {
+      "id": "storage",
+      "unit": "data",
+      "title": "Units of storage",
+      "code": "9CS.06",
+      "slides": [
+        23,
+        28
+      ],
+      "count": 17,
+      "notes": [
+        "1 bit is a 0 or 1; 4 bits = 1 nibble; 8 bits = 1 byte.",
+        "1000 bytes = 1 KB, 1000 KB = 1 MB, 1000 MB = 1 GB.",
+        "1000 GB = 1 TB, 1000 TB = 1 PB.",
+        "To convert to a smaller unit, multiply by 1000; to a larger unit, divide by 1000.",
+        "Example: 20 MB × 1000 = 20,000 KB. Example: 12 bits ÷ 4 = 3 nibbles."
+      ]
+    },
+    {
+      "id": "sound",
+      "unit": "data",
+      "title": "Analogue to digital sound",
+      "code": "9CS.05",
+      "slides": [
+        33,
+        34
+      ],
+      "count": 12,
+      "notes": [
+        "Natural sound is an analogue wave and is continuous.",
+        "Computers digitise sound using sampling and quantisation.",
+        "Sampling measures the wave at regular intervals.",
+        "Quantisation assigns a numeric value to the sound at each sampled point.",
+        "Digital sound is discrete, stored as binary and drawn as square waves; analogue sound is drawn as sine waves."
+      ]
+    },
+    {
+      "id": "logic",
+      "unit": "data",
+      "title": "Logic gates and circuits",
+      "code": "9CS.07",
+      "slides": [
+        34,
+        36
+      ],
+      "count": 12,
+      "notes": [
+        "AND outputs 1 only when both inputs are 1.",
+        "OR outputs 1 when at least one input is 1.",
+        "NOT inverts its input.",
+        "NAND = NOT AND; NOR = NOT OR.",
+        "Logic circuits combine gates to implement Boolean expressions."
+      ]
+    },
+    {
+      "id": "scalability",
+      "unit": "networks",
+      "title": "Network scalability",
+      "code": "9DC.03",
+      "slides": [
+        37,
+        40
+      ],
+      "count": 10,
+      "notes": [
+        "Scalability is a network's ability to handle increased demand.",
+        "Key factors: number of users, bandwidth and data access, hardware and storage, security, cost.",
+        "A switch connects devices to a LAN.",
+        "Growing a network needs more devices, bandwidth, storage and stronger security.",
+        "Expansion must remain affordable."
+      ]
+    },
+    {
+      "id": "security",
+      "unit": "networks",
+      "title": "Network security choices",
+      "code": "9DC.05",
+      "slides": [
+        40,
+        42
+      ],
+      "count": 12,
+      "notes": [
+        "Balance accessibility, cost and the sensitivity of different data sets.",
+        "Accessibility: authorised users should still be able to get in easily.",
+        "Cost includes equipment, time and maintenance.",
+        "More sensitive data needs stronger protection.",
+        "Give different users different permissions; a good solution balances all three considerations."
+      ]
+    },
+    {
+      "id": "topologies",
+      "unit": "networks",
+      "title": "Network topologies",
+      "code": "9DC.01",
+      "slides": [
+        42,
+        47
+      ],
+      "count": 12,
+      "notes": [
+        "A network is an interconnection of devices that communicate and share resources.",
+        "Topology is the arrangement of computers in a network.",
+        "Star: devices connect to a central switch; easy to expand, but the centre is a single point of failure.",
+        "Bus: all devices share one backbone cable; cheap, but a break can stop the network.",
+        "Ring: devices form a closed loop; orderly access, but a failure affects the ring."
+      ]
+    },
+    {
+      "id": "parity",
+      "unit": "networks",
+      "title": "Parity bits and error detection",
+      "code": "9DC.04",
+      "slides": [
+        43,
+        47
+      ],
+      "count": 11,
+      "notes": [
+        "A parity bit is one extra bit added to binary data for error detection.",
+        "Even or odd parity keeps the total number of 1s even or odd.",
+        "A single parity bit cannot correct errors.",
+        "It can miss errors when an even number of bits flip.",
+        "Data is accepted whenever the parity matches, even if the content is wrong."
+      ]
+    },
+    {
+      "id": "protocols",
+      "unit": "networks",
+      "title": "Protocols",
+      "code": "9DC.02",
+      "slides": [
+        47,
+        50
+      ],
+      "count": 12,
+      "notes": [
+        "A protocol is a set of rules that lets devices communicate — they must 'speak the same language'.",
+        "TCP/IP transmits data across the internet and handles how it is formatted and sent.",
+        "HTTP/HTTPS requests and transfers web pages.",
+        "Email: SMTP, POP3, IMAP. Files: FTP/SFTP. Remote access: SSH/Telnet. Management: SNMP.",
+        "Different types of data need different protocols."
+      ]
+    },
+    {
+      "id": "models",
+      "unit": "modelling",
+      "title": "Models",
+      "code": "9MD.01",
+      "slides": [
+        51,
+        53
+      ],
+      "count": 10,
+      "notes": [
+        "A model is a simplified representation of a real-life system.",
+        "Models are used to test, understand or predict how a system behaves.",
+        "They let us test ideas safely and cheaply.",
+        "Models cannot include every factor, so they have limitations.",
+        "Examples: flight simulators, surgery simulators, earthquake simulators and computer games."
+      ]
+    },
+    {
+      "id": "spreadsheets",
+      "unit": "modelling",
+      "title": "Spreadsheet models",
+      "code": "9MD.02 / 9MD.03 / 9MD.04",
+      "slides": [
+        54,
+        55
+      ],
+      "count": 11,
+      "notes": [
+        "Spreadsheet models represent real-life systems and help analyse data.",
+        "IF returns one value when a condition is true and another when it is false.",
+        "MIN and MAX return the smallest and largest values.",
+        "COUNT counts the numeric cells in a range.",
+        "Wrong formulas or incorrect data produce wrong results."
+      ]
+    }
+  ]
+}

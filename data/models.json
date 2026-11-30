@@ -1,0 +1,112 @@
+[
+  {
+    "q": "A model is…",
+    "a": "a simplified representation of a real-life system",
+    "w": [
+      "a real system with nothing simplified",
+      "a type of computer",
+      "a network protocol"
+    ],
+    "e": "Models simplify reality so we can study it.",
+    "p": 52
+  },
+  {
+    "q": "A model is used to…",
+    "a": "test, understand or predict how a system behaves",
+    "w": [
+      "replace all real systems forever",
+      "store files",
+      "connect to the internet"
+    ],
+    "e": "Models help us explore systems.",
+    "p": 52
+  },
+  {
+    "q": "Why can models be useful?",
+    "a": "They let us test ideas safely and cheaply",
+    "w": [
+      "They are always exact",
+      "They remove all risk from real life",
+      "They need no data"
+    ],
+    "e": "Testing a model is safer and often cheaper.",
+    "p": 52
+  },
+  {
+    "q": "A limitation of a model is that it…",
+    "a": "cannot include every factor that affects the real system",
+    "w": [
+      "is always too expensive",
+      "is always wrong",
+      "cannot be used by computers"
+    ],
+    "e": "Simplification means some factors are left out.",
+    "p": 53
+  },
+  {
+    "q": "A flight simulator is a model of…",
+    "a": "an aircraft and its flight",
+    "w": [
+      "a car engine",
+      "a network",
+      "a spreadsheet"
+    ],
+    "e": "It simulates flying an aircraft.",
+    "p": 52
+  },
+  {
+    "q": "Medical surgery simulators are used to…",
+    "a": "practise operations without risk to real patients",
+    "w": [
+      "replace all doctors",
+      "store medical records",
+      "design hospitals"
+    ],
+    "e": "They allow safe practice.",
+    "p": 52
+  },
+  {
+    "q": "Earthquake simulators help people…",
+    "a": "study and prepare for earthquake effects",
+    "w": [
+      "stop earthquakes",
+      "measure temperature",
+      "build websites"
+    ],
+    "e": "They model earthquake behaviour.",
+    "p": 52
+  },
+  {
+    "q": "Can a model predict every possible factor?",
+    "a": "No, because real systems are complex",
+    "w": [
+      "Yes, always",
+      "Only if it is a game",
+      "Only with a spreadsheet"
+    ],
+    "e": "Real systems have too many variables.",
+    "p": 53
+  },
+  {
+    "q": "When is it appropriate to use a model?",
+    "a": "When real testing is dangerous, expensive or impossible",
+    "w": [
+      "Only when it is free",
+      "Never",
+      "Only for games"
+    ],
+    "e": "Models are useful when real testing is impractical.",
+    "p": 53
+  },
+  {
+    "q": "A drawback of using models is…",
+    "a": "they may be inaccurate or miss important factors",
+    "w": [
+      "they are always illegal",
+      "they cannot use computers",
+      "they always cost nothing"
+    ],
+    "e": "A simplified model can be wrong.",
+    "p": 53
+  }
+]

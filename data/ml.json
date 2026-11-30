@@ -1,0 +1,112 @@
+[
+  {
+    "q": "Machine learning is when a program…",
+    "a": "automatically adapts its own processes or data",
+    "w": [
+      "is written by hand line by line",
+      "only follows fixed instructions forever",
+      "stores files on a disk"
+    ],
+    "e": "The program changes itself based on experience.",
+    "p": 16
+  },
+  {
+    "q": "A machine learns mainly by…",
+    "a": "example, using experience and stored steps",
+    "w": [
+      "reading human minds",
+      "asking the user every time",
+      "installing new hardware"
+    ],
+    "e": "Machines learn from examples and experience.",
+    "p": 16
+  },
+  {
+    "q": "Why does a machine need to learn?",
+    "a": "To improve its performance and respond to changes in data",
+    "w": [
+      "To use more electricity",
+      "To replace the internet",
+      "To slow down"
+    ],
+    "e": "Learning improves results as data changes.",
+    "p": 16
+  },
+  {
+    "q": "Which is an example of machine learning?",
+    "a": "Facial recognition",
+    "w": [
+      "Adding two numbers with a calculator",
+      "Typing a fixed password",
+      "Saving a file"
+    ],
+    "e": "Facial recognition improves by learning from examples.",
+    "p": 17
+  },
+  {
+    "q": "Which is an example of machine learning?",
+    "a": "Predictive text",
+    "w": [
+      "Formatting a document",
+      "Printing a page",
+      "Copying a folder"
+    ],
+    "e": "Predictive text learns from what you type.",
+    "p": 17
+  },
+  {
+    "q": "What does NLP stand for?",
+    "a": "Natural Language Processing",
+    "w": [
+      "New Logic Program",
+      "Network Layer Protocol",
+      "Natural Learning Path"
+    ],
+    "e": "NLP lets computers process human language.",
+    "p": 17
+  },
+  {
+    "q": "Recognising different types of food from images uses…",
+    "a": "machine learning",
+    "w": [
+      "a compiler",
+      "defragmentation",
+      "parity checking"
+    ],
+    "e": "Image recognition is a machine-learning task.",
+    "p": 17
+  },
+  {
+    "q": "Computer game AI is an example of…",
+    "a": "machine learning",
+    "w": [
+      "an operating system",
+      "a utility program",
+      "a storage unit"
+    ],
+    "e": "Game AI adapts its behaviour as it plays.",
+    "p": 17
+  },
+  {
+    "q": "Which task is NOT normally machine learning?",
+    "a": "A calculator solving 2 + 2",
+    "w": [
+      "Voice recognition",
+      "Image recognition",
+      "Predictive text"
+    ],
+    "e": "A calculator follows fixed rules; it does not learn.",
+    "p": 17
+  },
+  {
+    "q": "Machine learning helps a system respond to…",
+    "a": "changes in data",
+    "w": [
+      "changes in the weather only",
+      "user complaints",
+      "hardware prices"
+    ],
+    "e": "Learning lets the system adapt when data changes.",
+    "p": 16
+  }
+]

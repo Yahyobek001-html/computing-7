@@ -1,0 +1,134 @@
+[
+  {
+    "q": "A protocol is…",
+    "a": "a set of rules that allows devices to communicate",
+    "w": [
+      "a physical cable",
+      "a storage unit",
+      "a type of computer"
+    ],
+    "e": "Protocols are communication rules.",
+    "p": 48
+  },
+  {
+    "q": "Why do we need protocols?",
+    "a": "To ensure devices 'speak the same language' and transmit data in an organised way",
+    "w": [
+      "To make computers heavier",
+      "To slow down the network",
+      "To replace hardware"
+    ],
+    "e": "Without shared rules, devices could not understand each other.",
+    "p": 48
+  },
+  {
+    "q": "TCP/IP stands for…",
+    "a": "Transmission Control Protocol / Internet Protocol",
+    "w": [
+      "Transfer Control Program / Internal Protocol",
+      "Total Computer Internet Protocol",
+      "Text Control Process / Internet Port"
+    ],
+    "e": "TCP/IP = Transmission Control Protocol / Internet Protocol.",
+    "p": 49
+  },
+  {
+    "q": "TCP/IP is used for…",
+    "a": "transmitting data across the internet",
+    "w": [
+      "editing images",
+      "storing files on a disk",
+      "cooling a CPU"
+    ],
+    "e": "It handles internet data transmission.",
+    "p": 49
+  },
+  {
+    "q": "HTTP stands for…",
+    "a": "Hypertext Transfer Protocol",
+    "w": [
+      "High Transfer Text Program",
+      "Hyperlink Text Process",
+      "Home Transfer Protocol"
+    ],
+    "e": "HTTP = Hypertext Transfer Protocol.",
+    "p": 49
+  },
+  {
+    "q": "HTTP is used for…",
+    "a": "requesting and transmitting web pages between browsers and servers",
+    "w": [
+      "sending emails",
+      "managing networks",
+      "remote access"
+    ],
+    "e": "HTTP carries HTML pages.",
+    "p": 49
+  },
+  {
+    "q": "Which protocols are used for email?",
+    "a": "SMTP, POP3 and IMAP",
+    "w": [
+      "FTP and SFTP",
+      "SSH and Telnet",
+      "SNMP"
+    ],
+    "e": "Email uses SMTP for sending and POP3/IMAP for receiving.",
+    "p": 50
+  },
+  {
+    "q": "Which protocol is used for file transmission?",
+    "a": "FTP",
+    "w": [
+      "HTTP",
+      "SMTP",
+      "SNMP"
+    ],
+    "e": "FTP = File Transfer Protocol.",
+    "p": 50
+  },
+  {
+    "q": "Which protocol is used for remote access?",
+    "a": "SSH",
+    "w": [
+      "FTP",
+      "SMTP",
+      "IMAP"
+    ],
+    "e": "SSH (and Telnet) provide remote access.",
+    "p": 50
+  },
+  {
+    "q": "Which protocol is used for network management?",
+    "a": "SNMP",
+    "w": [
+      "HTTP",
+      "POP3",
+      "RTMP"
+    ],
+    "e": "SNMP = Simple Network Management Protocol.",
+    "p": 50
+  },
+  {
+    "q": "Which protocols can be used for streaming video?",
+    "a": "HTTP/HTTPS, HLS, RTMP or WebRTC",
+    "w": [
+      "SMTP and POP3",
+      "FTP and SFTP",
+      "SNMP"
+    ],
+    "e": "Streaming uses media-friendly protocols.",
+    "p": 50
+  },
+  {
+    "q": "Do all types of data need the same protocol?",
+    "a": "No, different data has different transmission needs",
+    "w": [
+      "Yes, always",
+      "Only images do",
+      "Only text does"
+    ],
+    "e": "Protocol choice depends on the data.",
+    "p": 49
+  }
+]

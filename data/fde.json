@@ -1,0 +1,112 @@
+[
+  {
+    "q": "A program is stored as…",
+    "a": "a list of instructions the processor runs one at a time",
+    "w": [
+      "a single machine code number",
+      "a database of images",
+      "one long word"
+    ],
+    "e": "The processor executes instructions one at a time.",
+    "p": 10
+  },
+  {
+    "q": "In the fetch stage, the computer…",
+    "a": "gets the instruction from memory (RAM)",
+    "w": [
+      "understands the instruction",
+      "carries out the instruction",
+      "saves the file to disk"
+    ],
+    "e": "Fetch means retrieving the instruction from RAM.",
+    "p": 11
+  },
+  {
+    "q": "In the decode stage…",
+    "a": "the computer understands the meaning of the instruction",
+    "w": [
+      "the instruction is fetched from RAM",
+      "the instruction is executed",
+      "the instruction is deleted"
+    ],
+    "e": "Decode works out what the instruction means.",
+    "p": 11
+  },
+  {
+    "q": "In the execute stage…",
+    "a": "the computer carries out the decoded instruction",
+    "w": [
+      "the instruction is fetched",
+      "the instruction is decoded",
+      "the instruction is stored"
+    ],
+    "e": "Execute performs the operation.",
+    "p": 11
+  },
+  {
+    "q": "What is the correct order of the FDE cycle?",
+    "a": "Fetch → Decode → Execute",
+    "w": [
+      "Decode → Fetch → Execute",
+      "Execute → Decode → Fetch",
+      "Fetch → Execute → Decode"
+    ],
+    "e": "Fetch first, then decode, then execute.",
+    "p": 11
+  },
+  {
+    "q": "Where is the instruction fetched from?",
+    "a": "RAM (main memory)",
+    "w": [
+      "The hard disk",
+      "The monitor",
+      "The keyboard"
+    ],
+    "e": "Instructions are fetched from main memory.",
+    "p": 11
+  },
+  {
+    "q": "Follow the instruction: add 10 and 3, subtract 7, multiply by 10. What is the result?",
+    "a": "60",
+    "w": [
+      "50",
+      "66",
+      "30"
+    ],
+    "e": "10 + 3 = 13; 13 − 7 = 6; 6 × 10 = 60.",
+    "p": 10
+  },
+  {
+    "q": "The binary code that the processor executes is called…",
+    "a": "machine code",
+    "w": [
+      "mnemonics",
+      "source code",
+      "high-level language"
+    ],
+    "e": "Machine code is the binary instruction set of the processor.",
+    "p": 11
+  },
+  {
+    "q": "Short human-readable instruction names such as ADD and SUB are called…",
+    "a": "mnemonics",
+    "w": [
+      "machine code",
+      "protocols",
+      "logic gates"
+    ],
+    "e": "Mnemonics are easier-to-read instruction names.",
+    "p": 11
+  },
+  {
+    "q": "Little Man Computer (LMC) is used to…",
+    "a": "simulate how instructions are fetched and executed",
+    "w": [
+      "design web pages",
+      "store files",
+      "compress images"
+    ],
+    "e": "LMC is a simulator for understanding the FDE cycle.",
+    "p": 11
+  }
+]

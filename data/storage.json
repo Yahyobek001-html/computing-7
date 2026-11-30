@@ -1,0 +1,189 @@
+[
+  {
+    "q": "What is the smallest unit of storage?",
+    "a": "Bit",
+    "w": [
+      "Byte",
+      "Nibble",
+      "Kilobyte"
+    ],
+    "e": "A bit is a single 0 or 1.",
+    "p": 26
+  },
+  {
+    "q": "4 bits are equal to…",
+    "a": "1 nibble",
+    "w": [
+      "1 byte",
+      "1 KB",
+      "1 MB"
+    ],
+    "e": "Four bits make one nibble.",
+    "p": 26
+  },
+  {
+    "q": "8 bits are equal to…",
+    "a": "1 byte",
+    "w": [
+      "1 nibble",
+      "1 KB",
+      "1 bit"
+    ],
+    "e": "Eight bits make one byte.",
+    "p": 26
+  },
+  {
+    "q": "1000 bytes are equal to…",
+    "a": "1 KB",
+    "w": [
+      "1 MB",
+      "1 GB",
+      "1 nibble"
+    ],
+    "e": "1000 bytes = 1 kilobyte.",
+    "p": 26
+  },
+  {
+    "q": "1000 KB are equal to…",
+    "a": "1 MB",
+    "w": [
+      "1 GB",
+      "1 TB",
+      "1 byte"
+    ],
+    "e": "1000 KB = 1 megabyte.",
+    "p": 26
+  },
+  {
+    "q": "1000 MB are equal to…",
+    "a": "1 GB",
+    "w": [
+      "1 MB",
+      "1 TB",
+      "1 PB"
+    ],
+    "e": "1000 MB = 1 gigabyte.",
+    "p": 26
+  },
+  {
+    "q": "1000 GB are equal to…",
+    "a": "1 TB",
+    "w": [
+      "1 GB",
+      "1 PB",
+      "1 MB"
+    ],
+    "e": "1000 GB = 1 terabyte.",
+    "p": 26
+  },
+  {
+    "q": "1000 TB are equal to…",
+    "a": "1 PB",
+    "w": [
+      "1 TB",
+      "1 GB",
+      "1 EB"
+    ],
+    "e": "1000 TB = 1 petabyte.",
+    "p": 26
+  },
+  {
+    "q": "Convert 20 MB to KB.",
+    "a": "20,000 KB",
+    "w": [
+      "2,000 KB",
+      "200,000 KB",
+      "20 KB"
+    ],
+    "e": "20 × 1000 = 20,000 KB.",
+    "p": 26
+  },
+  {
+    "q": "Convert 5120 KB to MB.",
+    "a": "5.12 MB",
+    "w": [
+      "5 MB",
+      "51.2 MB",
+      "0.512 MB"
+    ],
+    "e": "5120 ÷ 1000 = 5.12 MB.",
+    "p": 27
+  },
+  {
+    "q": "Convert 3 GB to KB.",
+    "a": "3,000,000 KB",
+    "w": [
+      "3,000 KB",
+      "300,000 KB",
+      "30,000 KB"
+    ],
+    "e": "3 GB × 1000 = 3000 MB; × 1000 = 3,000,000 KB.",
+    "p": 27
+  },
+  {
+    "q": "Convert 12 nibbles to bytes.",
+    "a": "6 bytes",
+    "w": [
+      "3 bytes",
+      "12 bytes",
+      "48 bytes"
+    ],
+    "e": "Two nibbles make a byte: 12 ÷ 2 = 6.",
+    "p": 27
+  },
+  {
+    "q": "Convert 25,000 MB to TB.",
+    "a": "25 TB",
+    "w": [
+      "2.5 TB",
+      "250 TB",
+      "0.25 TB"
+    ],
+    "e": "25,000 ÷ 1000 = 25 TB.",
+    "p": 27
+  },
+  {
+    "q": "Convert 1.3 MB to GB.",
+    "a": "0.0013 GB",
+    "w": [
+      "0.013 GB",
+      "0.13 GB",
+      "1.3 GB"
+    ],
+    "e": "1.3 ÷ 1000 = 0.0013 GB.",
+    "p": 27
+  },
+  {
+    "q": "Convert 0.34 GB to MB.",
+    "a": "340 MB",
+    "w": [
+      "34 MB",
+      "3400 MB",
+      "3.4 MB"
+    ],
+    "e": "0.34 × 1000 = 340 MB.",
+    "p": 27
+  },
+  {
+    "q": "How many nibbles are in 12 bits?",
+    "a": "3",
+    "w": [
+      "2",
+      "4",
+      "12"
+    ],
+    "e": "12 bits ÷ 4 = 3 nibbles.",
+    "p": 26
+  },
+  {
+    "q": "Put these in ascending order: bit, nibble, byte, KB.",
+    "a": "bit → nibble → byte → KB",
+    "w": [
+      "nibble → bit → KB → byte",
+      "byte → bit → nibble → KB",
+      "KB → byte → nibble → bit"
+    ],
+    "e": "Each step is larger than the one before.",
+    "p": 25
+  }
+]

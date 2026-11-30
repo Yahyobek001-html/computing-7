@@ -1,0 +1,112 @@
+[
+  {
+    "q": "Network scalability is…",
+    "a": "the capability of a network to handle increased demands",
+    "w": [
+      "the speed of one computer",
+      "the colour of the cables",
+      "a type of protocol"
+    ],
+    "e": "Scalability is about coping with growth.",
+    "p": 38
+  },
+  {
+    "q": "Which is a key scalability factor?",
+    "a": "Number of users",
+    "w": [
+      "Screen size",
+      "Keyboard layout",
+      "Printer colour"
+    ],
+    "e": "More users put more demand on the network.",
+    "p": 38
+  },
+  {
+    "q": "Which device connects devices to a LAN?",
+    "a": "Switch",
+    "w": [
+      "Monitor",
+      "Printer",
+      "Keyboard"
+    ],
+    "e": "A switch connects devices within a local area network.",
+    "p": 37
+  },
+  {
+    "q": "'Bandwidth and accessibility of data' asks…",
+    "a": "whether the network can manage increasing data traffic",
+    "w": [
+      "how many colours a screen shows",
+      "who owns the building",
+      "what the company logo is"
+    ],
+    "e": "Bandwidth determines how much data can flow.",
+    "p": 38
+  },
+  {
+    "q": "Why is cost a scalability factor?",
+    "a": "Expanding the network must be affordable",
+    "w": [
+      "Because cables are free",
+      "Because users pay nothing",
+      "Because security is unnecessary"
+    ],
+    "e": "Scaling up needs a realistic budget.",
+    "p": 38
+  },
+  {
+    "q": "How can security be affected by scaling?",
+    "a": "A larger network may need a stronger firewall and more controls",
+    "w": [
+      "It never changes",
+      "It becomes unnecessary",
+      "It only affects printers"
+    ],
+    "e": "More users mean more potential weak points.",
+    "p": 38
+  },
+  {
+    "q": "A company grows from 10 to 100 employees. What is most likely needed?",
+    "a": "More switches and routers, more bandwidth and stronger security",
+    "w": [
+      "Fewer devices",
+      "No changes at all",
+      "Only a new printer"
+    ],
+    "e": "Growth needs extra hardware, bandwidth and protection.",
+    "p": 39
+  },
+  {
+    "q": "What happens if you add many devices without upgrading the network?",
+    "a": "Performance may slow down and traffic may increase",
+    "w": [
+      "The network gets faster automatically",
+      "Nothing changes",
+      "Storage doubles"
+    ],
+    "e": "The network can become congested.",
+    "p": 38
+  },
+  {
+    "q": "Which is NOT a scalability factor?",
+    "a": "The brand of the office chairs",
+    "w": [
+      "Number of users",
+      "Bandwidth",
+      "Cost of expansion"
+    ],
+    "e": "Furniture does not affect network capacity.",
+    "p": 38
+  },
+  {
+    "q": "A scalable network can grow…",
+    "a": "without a major redesign or loss of performance",
+    "w": [
+      "only by replacing every device",
+      "only if it has one user",
+      "only when offline"
+    ],
+    "e": "Scalable networks expand smoothly.",
+    "p": 38
+  }
+]

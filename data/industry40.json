@@ -1,0 +1,189 @@
+[
+  {
+    "q": "Automation means…",
+    "a": "a system operating without human interaction",
+    "w": [
+      "a system needing constant human control",
+      "a type of robot",
+      "a programming language"
+    ],
+    "e": "Automated systems work on their own.",
+    "p": 13
+  },
+  {
+    "q": "Automation in manufacturing is…",
+    "a": "using computers and digital technologies to improve the production of goods",
+    "w": [
+      "making products entirely by hand",
+      "selling goods online",
+      "replacing all workers permanently"
+    ],
+    "e": "It improves how goods are produced.",
+    "p": 13
+  },
+  {
+    "q": "Robotics is…",
+    "a": "the design, construction and use of devices that simulate human actions",
+    "w": [
+      "writing computer programs",
+      "connecting to the internet",
+      "storing data"
+    ],
+    "e": "Robots mimic human actions.",
+    "p": 13
+  },
+  {
+    "q": "Which is a characteristic of traditional manufacturing?",
+    "a": "Labour-intensive manual operations",
+    "w": [
+      "Fully automated production",
+      "AI-controlled robots",
+      "No workers at all"
+    ],
+    "e": "Traditional factories rely on manual work.",
+    "p": 13
+  },
+  {
+    "q": "Which is a characteristic of computerised manufacturing?",
+    "a": "Increased efficiency and productivity",
+    "w": [
+      "Slower production rates",
+      "More manual work",
+      "Less quality control"
+    ],
+    "e": "Computerisation speeds up and improves production.",
+    "p": 13
+  },
+  {
+    "q": "Industry 1.0 was based on…",
+    "a": "mechanisation using water and steam",
+    "w": [
+      "electricity and assembly lines",
+      "computers and electronics",
+      "AI and the Internet of Things"
+    ],
+    "e": "Steam and water powered the first industrial revolution.",
+    "p": 16
+  },
+  {
+    "q": "Industry 2.0 introduced…",
+    "a": "mass production with electricity and assembly lines",
+    "w": [
+      "steam engines",
+      "smart factories",
+      "the internet"
+    ],
+    "e": "Electricity and assembly lines enabled mass production.",
+    "p": 16
+  },
+  {
+    "q": "Industry 3.0 introduced…",
+    "a": "automation with computers and programmable machines",
+    "w": [
+      "hand tools",
+      "steam power",
+      "manual farming"
+    ],
+    "e": "Computers began controlling manufacturing.",
+    "p": 16
+  },
+  {
+    "q": "Industry 4.0 is known as…",
+    "a": "smart manufacturing",
+    "w": [
+      "mass production",
+      "mechanisation",
+      "manual production"
+    ],
+    "e": "Industry 4.0 connects computers, robots, sensors and AI.",
+    "p": 16
+  },
+  {
+    "q": "Which technology is a feature of Industry 4.0?",
+    "a": "The Internet of Things (IoT)",
+    "w": [
+      "The steam engine",
+      "The assembly line",
+      "The typewriter"
+    ],
+    "e": "IoT lets machines communicate over networks.",
+    "p": 16
+  },
+  {
+    "q": "What do sensors do in a smart factory?",
+    "a": "Collect information about machines and products",
+    "w": [
+      "Assemble car parts",
+      "Display web pages",
+      "Store backups"
+    ],
+    "e": "Sensors gather data such as temperature.",
+    "p": 16
+  },
+  {
+    "q": "How does AI help in Industry 4.0?",
+    "a": "It analyses large amounts of data and helps machines make decisions",
+    "w": [
+      "It replaces the internet",
+      "It removes the need for data",
+      "It makes robots slower"
+    ],
+    "e": "AI finds patterns and supports decisions.",
+    "p": 16
+  },
+  {
+    "q": "'Robots can perform dangerous jobs.' Is this a benefit or a risk?",
+    "a": "Benefit",
+    "w": [
+      "Risk",
+      "Neither",
+      "Both equally"
+    ],
+    "e": "Keeping humans away from danger is a benefit.",
+    "p": 17
+  },
+  {
+    "q": "'Some workers may lose their jobs.' Is this a benefit or a risk?",
+    "a": "Risk",
+    "w": [
+      "Benefit",
+      "Neither",
+      "Both equally"
+    ],
+    "e": "Job displacement is a risk of automation.",
+    "p": 17
+  },
+  {
+    "q": "'A computer failure could stop the entire production line.' Is this a benefit or a risk?",
+    "a": "Risk",
+    "w": [
+      "Benefit",
+      "Neither",
+      "Both equally"
+    ],
+    "e": "Dependence on computers creates downtime risk.",
+    "p": 17
+  },
+  {
+    "q": "'Robots and sensors can be expensive to install.' Is this a benefit or a risk?",
+    "a": "Risk",
+    "w": [
+      "Benefit",
+      "Neither",
+      "Both equally"
+    ],
+    "e": "High installation cost is a risk.",
+    "p": 17
+  },
+  {
+    "q": "The Internet of Things allows machines to…",
+    "a": "communicate with computers and other devices over networks",
+    "w": [
+      "work without electricity",
+      "avoid every error",
+      "replace all sensors"
+    ],
+    "e": "IoT connects devices so they can exchange data.",
+    "p": 16
+  }
+]

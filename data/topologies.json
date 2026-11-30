@@ -1,0 +1,134 @@
+[
+  {
+    "q": "A computer network is…",
+    "a": "an interconnection of computers and devices to communicate and share resources",
+    "w": [
+      "a single computer",
+      "a type of software",
+      "a storage unit"
+    ],
+    "e": "Networks connect devices so they can share data.",
+    "p": 43
+  },
+  {
+    "q": "Network topology is…",
+    "a": "the arrangement of computers in a network",
+    "w": [
+      "the speed of the internet",
+      "a security rule",
+      "a programming language"
+    ],
+    "e": "Topology describes how devices are arranged.",
+    "p": 43
+  },
+  {
+    "q": "In a star topology, devices connect to…",
+    "a": "a central hub or switch",
+    "w": [
+      "a single backbone cable",
+      "a closed ring",
+      "each other directly"
+    ],
+    "e": "The star has a central device.",
+    "p": 44
+  },
+  {
+    "q": "In a bus topology, devices share…",
+    "a": "a single backbone cable",
+    "w": [
+      "a central switch",
+      "a closed loop",
+      "a wireless router only"
+    ],
+    "e": "The bus uses one shared cable.",
+    "p": 44
+  },
+  {
+    "q": "In a ring topology, devices are connected…",
+    "a": "in a closed loop",
+    "w": [
+      "to a central hub",
+      "to one shared backbone",
+      "in parallel pairs"
+    ],
+    "e": "The ring forms a circle.",
+    "p": 44
+  },
+  {
+    "q": "A main advantage of the star topology is…",
+    "a": "it is easy to add or remove devices and isolate faults",
+    "w": [
+      "it needs the least cable",
+      "it has no central point",
+      "it cannot fail"
+    ],
+    "e": "Each device has its own link to the centre.",
+    "p": 44
+  },
+  {
+    "q": "A main disadvantage of the star topology is…",
+    "a": "if the central device fails, the network stops",
+    "w": [
+      "devices cannot be added",
+      "it uses no cable",
+      "it is always wireless"
+    ],
+    "e": "The centre is a single point of failure.",
+    "p": 44
+  },
+  {
+    "q": "A main advantage of the bus topology is…",
+    "a": "it is cheap and uses little cable",
+    "w": [
+      "it has a central switch",
+      "it is always the fastest",
+      "it needs no terminators"
+    ],
+    "e": "One backbone keeps costs low.",
+    "p": 44
+  },
+  {
+    "q": "A main disadvantage of the bus topology is…",
+    "a": "a break in the backbone can stop the whole network",
+    "w": [
+      "it needs a central hub",
+      "it is very expensive",
+      "devices cannot share data"
+    ],
+    "e": "All traffic depends on the backbone.",
+    "p": 44
+  },
+  {
+    "q": "A main advantage of the ring topology is…",
+    "a": "devices take turns, so collisions are avoided",
+    "w": [
+      "it uses a central switch",
+      "it needs the least cable",
+      "any device can fail safely"
+    ],
+    "e": "Orderly access reduces collisions.",
+    "p": 44
+  },
+  {
+    "q": "A main disadvantage of the ring topology is…",
+    "a": "a failure can affect the whole ring",
+    "w": [
+      "it needs the most cable",
+      "it cannot connect computers",
+      "it uses radio waves only"
+    ],
+    "e": "Data must travel around the loop.",
+    "p": 44
+  },
+  {
+    "q": "Which topology uses a central switch?",
+    "a": "Star",
+    "w": [
+      "Bus",
+      "Ring",
+      "Mesh"
+    ],
+    "e": "A star connects every device to a central switch.",
+    "p": 44
+  }
+]

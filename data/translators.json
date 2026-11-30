@@ -1,0 +1,134 @@
+[
+  {
+    "q": "A program translator converts…",
+    "a": "high- or low-level language programs into machine code",
+    "w": [
+      "machine code into English",
+      "images into sound",
+      "data into backups"
+    ],
+    "e": "Translators turn human-readable code into machine-readable code.",
+    "p": 22
+  },
+  {
+    "q": "Which two are types of translator?",
+    "a": "Compilers and interpreters",
+    "w": [
+      "GUIs and CLIs",
+      "Bits and bytes",
+      "Routers and switches"
+    ],
+    "e": "Compilers and interpreters both translate code.",
+    "p": 22
+  },
+  {
+    "q": "A compiler translates…",
+    "a": "the entire program into machine code before execution",
+    "w": [
+      "one line at a time while running",
+      "only comments",
+      "only the first line"
+    ],
+    "e": "A compiler translates the whole program first.",
+    "p": 22
+  },
+  {
+    "q": "An interpreter translates…",
+    "a": "and executes code line by line",
+    "w": [
+      "the whole program before running",
+      "machine code into source code",
+      "only errors"
+    ],
+    "e": "Interpreters work line by line.",
+    "p": 22
+  },
+  {
+    "q": "Which is generally faster to execute?",
+    "a": "A compiled program",
+    "w": [
+      "An interpreted program",
+      "Both are always equal",
+      "Neither can run"
+    ],
+    "e": "Compiled code does not need re-translation at run time.",
+    "p": 22
+  },
+  {
+    "q": "Which translator must be present for the program to run?",
+    "a": "An interpreter",
+    "w": [
+      "A compiler",
+      "A defragmenter",
+      "A firewall"
+    ],
+    "e": "An interpreted program needs the interpreter each time.",
+    "p": 22
+  },
+  {
+    "q": "Which translator produces an executable file that can run independently?",
+    "a": "A compiler",
+    "w": [
+      "An interpreter",
+      "A debugger",
+      "A text editor"
+    ],
+    "e": "A compiler produces a standalone executable.",
+    "p": 22
+  },
+  {
+    "q": "How does a compiler report errors?",
+    "a": "All errors are reported at once",
+    "w": [
+      "One error per line, stopping at the first",
+      "It hides all errors",
+      "It fixes errors automatically"
+    ],
+    "e": "Compilers report the full set of errors together.",
+    "p": 22
+  },
+  {
+    "q": "How does an interpreter report errors?",
+    "a": "It reports each line and halts until the error is fixed",
+    "w": [
+      "It reports all errors at once",
+      "It ignores errors",
+      "It compiles first"
+    ],
+    "e": "Interpreters stop at the first faulty line.",
+    "p": 22
+  },
+  {
+    "q": "Python is usually…",
+    "a": "interpreted",
+    "w": [
+      "compiled to an independent executable",
+      "written directly in machine code",
+      "not translated at all"
+    ],
+    "e": "Python code is normally run by an interpreter.",
+    "p": 22
+  },
+  {
+    "q": "C++ is usually…",
+    "a": "compiled",
+    "w": [
+      "interpreted line by line",
+      "not a programming language",
+      "run only in a browser"
+    ],
+    "e": "C++ programs are normally compiled.",
+    "p": 22
+  },
+  {
+    "q": "Why is compiled code often faster?",
+    "a": "It is already translated, so no re-translation is needed at run time",
+    "w": [
+      "It uses less electricity",
+      "It always has no errors",
+      "It is always shorter"
+    ],
+    "e": "Translation happens once, before execution.",
+    "p": 22
+  }
+]

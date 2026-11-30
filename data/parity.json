@@ -1,0 +1,123 @@
+[
+  {
+    "q": "A parity bit is used to…",
+    "a": "detect errors in data transmission",
+    "w": [
+      "compress files",
+      "encrypt data",
+      "increase storage"
+    ],
+    "e": "Parity checking detects transmission errors.",
+    "p": 46
+  },
+  {
+    "q": "A parity bit is…",
+    "a": "an extra bit added to make the number of 1s even or odd",
+    "w": [
+      "a replacement for a byte",
+      "a type of protocol",
+      "a network cable"
+    ],
+    "e": "The parity bit enforces even or odd parity.",
+    "p": 46
+  },
+  {
+    "q": "How many bits does a parity bit add?",
+    "a": "1",
+    "w": [
+      "2",
+      "4",
+      "8"
+    ],
+    "e": "One extra bit is added to each data sequence.",
+    "p": 46
+  },
+  {
+    "q": "Even parity means the total number of 1s, including the parity bit, is…",
+    "a": "even",
+    "w": [
+      "odd",
+      "zero",
+      "always 8"
+    ],
+    "e": "Even parity keeps the count of 1s even.",
+    "p": 46
+  },
+  {
+    "q": "Using even parity, which parity bit makes 1011001 valid?",
+    "a": "0",
+    "w": [
+      "1",
+      "2",
+      "8"
+    ],
+    "e": "1011001 already has four 1s, so parity 0 keeps the total even.",
+    "p": 46
+  },
+  {
+    "q": "Using odd parity, which parity bit makes 1011001 valid?",
+    "a": "1",
+    "w": [
+      "0",
+      "2",
+      "8"
+    ],
+    "e": "Adding 1 gives five 1s — an odd total.",
+    "p": 46
+  },
+  {
+    "q": "What is the main challenge of parity checking?",
+    "a": "Data is accepted if the parity matches, even when the data is wrong",
+    "w": [
+      "It is too slow",
+      "It cannot store data",
+      "It only works offline"
+    ],
+    "e": "Parity does not prove the data is correct.",
+    "p": 46
+  },
+  {
+    "q": "A sender sends 10111010 and the receiver gets 10101000. What may parity checking do?",
+    "a": "Accept the data because the parity still matches",
+    "w": [
+      "Always detect the error",
+      "Correct the data",
+      "Delete the data"
+    ],
+    "e": "Two bits changed, so the parity can still match.",
+    "p": 46
+  },
+  {
+    "q": "Can a simple parity bit correct errors?",
+    "a": "No, it can only detect some errors",
+    "w": [
+      "Yes, always",
+      "Yes, if the data is binary",
+      "Only in networks"
+    ],
+    "e": "Parity detects but does not correct.",
+    "p": 46
+  },
+  {
+    "q": "Which errors can a single parity bit miss?",
+    "a": "An even number of bits flipping",
+    "w": [
+      "A single bit flipping",
+      "Any error at all",
+      "No errors"
+    ],
+    "e": "An even number of flips leaves parity unchanged.",
+    "p": 46
+  },
+  {
+    "q": "The parity bit is added to…",
+    "a": "the binary data sequence",
+    "w": [
+      "the network cable",
+      "the monitor",
+      "the operating system"
+    ],
+    "e": "It is appended to the data being sent.",
+    "p": 46
+  }
+]

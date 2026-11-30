@@ -1,0 +1,134 @@
+[
+  {
+    "q": "What is an operating system (OS)?",
+    "a": "System software that manages hardware and software and provides an interface between the user and the computer",
+    "w": [
+      "An application used to create documents",
+      "A physical component that stores files",
+      "A program that only connects to the internet"
+    ],
+    "e": "The OS manages the system and provides the user interface.",
+    "p": 4
+  },
+  {
+    "q": "Which task is performed by an operating system?",
+    "a": "Managing memory and running applications",
+    "w": [
+      "Editing a photograph",
+      "Writing a letter",
+      "Designing a presentation"
+    ],
+    "e": "Editing, writing and designing are application tasks; the OS manages the system.",
+    "p": 4
+  },
+  {
+    "q": "Which of these is NOT a function of an operating system?",
+    "a": "Editing digital photographs",
+    "w": [
+      "Managing files and folders",
+      "Managing hardware resources",
+      "Providing a user interface"
+    ],
+    "e": "Editing photographs is an application program task.",
+    "p": 4
+  },
+  {
+    "q": "What does GUI stand for?",
+    "a": "Graphical User Interface",
+    "w": [
+      "General User Input",
+      "Graphical Utility Interface",
+      "Guided User Interaction"
+    ],
+    "e": "GUI = Graphical User Interface.",
+    "p": 7
+  },
+  {
+    "q": "Which interface uses windows, icons, menus and a pointer (WIMP)?",
+    "a": "GUI",
+    "w": [
+      "CLI",
+      "NLI",
+      "API"
+    ],
+    "e": "WIMP stands for Windows, Icons, Menus and Pointer — the GUI style.",
+    "p": 7
+  },
+  {
+    "q": "A command-line interface (CLI) communicates with the user through…",
+    "a": "typed text commands",
+    "w": [
+      "windows and icons",
+      "spoken conversation",
+      "hand gestures"
+    ],
+    "e": "A CLI relies on written text commands.",
+    "p": 7
+  },
+  {
+    "q": "Which pair are examples of command-line interface operating systems?",
+    "a": "UNIX and MS-DOS",
+    "w": [
+      "Windows and macOS",
+      "Android and iOS",
+      "Siri and Alexa"
+    ],
+    "e": "UNIX and MS-DOS are classic CLI systems.",
+    "p": 7
+  },
+  {
+    "q": "Which is an example of a natural language interface (NLI)?",
+    "a": "Siri, Alexa and Google Assistant",
+    "w": [
+      "MS-DOS and UNIX",
+      "Windows and macOS",
+      "FTP and HTTP"
+    ],
+    "e": "NLIs understand conversational human language.",
+    "p": 7
+  },
+  {
+    "q": "An NLI lets a user interact…",
+    "a": "in a conversational way using human language and gestures",
+    "w": [
+      "only by typing commands",
+      "only with a mouse and keyboard",
+      "by writing machine code"
+    ],
+    "e": "Natural language interfaces understand speech and gestures.",
+    "p": 7
+  },
+  {
+    "q": "Which OS interface type runs on most modern smartphones?",
+    "a": "GUI",
+    "w": [
+      "CLI",
+      "NLI only",
+      "No interface"
+    ],
+    "e": "Phones are controlled through touch-based graphical interfaces.",
+    "p": 7
+  },
+  {
+    "q": "Why is a device 'useless without its OS'?",
+    "a": "The OS manages its hardware and lets the user control it",
+    "w": [
+      "The OS is the screen",
+      "The OS supplies the electricity",
+      "The OS is the internet connection"
+    ],
+    "e": "Without an OS the hardware cannot be managed or used.",
+    "p": 4
+  },
+  {
+    "q": "Which OS manages all aspects of the hardware and software for the user?",
+    "a": "The operating system",
+    "w": [
+      "A spreadsheet",
+      "A web page",
+      "A compiler only"
+    ],
+    "e": "That is the definition of an operating system.",
+    "p": 4
+  }
+]

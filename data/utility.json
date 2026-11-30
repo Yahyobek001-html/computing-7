@@ -1,0 +1,134 @@
+[
+  {
+    "q": "Utility programs are…",
+    "a": "system software designed to maintain the computer system",
+    "w": [
+      "application software for personal tasks",
+      "physical parts inside the computer",
+      "programming languages"
+    ],
+    "e": "Utilities keep the system healthy and organised.",
+    "p": 7
+  },
+  {
+    "q": "Utility programs mainly perform…",
+    "a": "housekeeping tasks",
+    "w": [
+      "game playing",
+      "web design",
+      "social media posting"
+    ],
+    "e": "They maintain the system rather than do user work.",
+    "p": 7
+  },
+  {
+    "q": "Which of these is a utility program?",
+    "a": "Disk defragmenter",
+    "w": [
+      "Spreadsheet",
+      "Web browser",
+      "Photo editor"
+    ],
+    "e": "The others are application programs.",
+    "p": 7
+  },
+  {
+    "q": "Which utility reorganises data on a disk into contiguous sections?",
+    "a": "Defragmentation",
+    "w": [
+      "Compression",
+      "Backup",
+      "Disk cleanup"
+    ],
+    "e": "Defragmentation makes files contiguous.",
+    "p": 8
+  },
+  {
+    "q": "Which utility reduces file sizes for easier storage and faster transmission?",
+    "a": "Compression",
+    "w": [
+      "Defragmentation",
+      "Antivirus",
+      "Registry cleaner"
+    ],
+    "e": "Compression encodes data more efficiently.",
+    "p": 7
+  },
+  {
+    "q": "Which utility frees disk space by removing temporary files and system caches?",
+    "a": "Disk cleanup",
+    "w": [
+      "Defragmentation",
+      "Backup",
+      "Partitioning"
+    ],
+    "e": "Disk cleanup removes unnecessary data.",
+    "p": 8
+  },
+  {
+    "q": "Which utility creates copies of files or entire systems to prevent data loss?",
+    "a": "Backup",
+    "w": [
+      "Antivirus",
+      "Compression",
+      "Disk cleanup"
+    ],
+    "e": "Backups protect against hardware failure and accidental deletion.",
+    "p": 8
+  },
+  {
+    "q": "Which utility detects, prevents and removes malicious software?",
+    "a": "Antivirus / security software",
+    "w": [
+      "Disk defragmenter",
+      "Backup",
+      "Disk cleanup"
+    ],
+    "e": "Security software protects the computer from threats.",
+    "p": 8
+  },
+  {
+    "q": "Which utility helps partition, format and manage storage drives?",
+    "a": "Disk management",
+    "w": [
+      "Compression",
+      "Antivirus",
+      "Registry cleaner"
+    ],
+    "e": "Disk management optimises how drives are used.",
+    "p": 8
+  },
+  {
+    "q": "Which utility scans and cleans the Windows Registry?",
+    "a": "Registry cleaner",
+    "w": [
+      "Defragmenter",
+      "Backup",
+      "Firewall"
+    ],
+    "e": "The registry stores configuration settings for Windows and its applications.",
+    "p": 9
+  },
+  {
+    "q": "What is a driver?",
+    "a": "A utility program that lets the OS communicate with a hardware device",
+    "w": [
+      "A type of application program",
+      "A network protocol",
+      "A unit of storage"
+    ],
+    "e": "Drivers translate OS instructions for specific hardware.",
+    "p": 7
+  },
+  {
+    "q": "Utility programs differ from application software because they…",
+    "a": "maintain the system rather than help the user perform personal tasks",
+    "w": [
+      "cost more money",
+      "only run online",
+      "are physical hardware"
+    ],
+    "e": "Utilities are system software, not application software.",
+    "p": 7
+  }
+]

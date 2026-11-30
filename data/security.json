@@ -1,0 +1,134 @@
+[
+  {
+    "q": "The three main network security choices are…",
+    "a": "accessibility, cost and the relative security of data sets",
+    "w": [
+      "speed, colour and size",
+      "bits, bytes and nibbles",
+      "bus, ring and star"
+    ],
+    "e": "These three must be balanced.",
+    "p": 41
+  },
+  {
+    "q": "Accessibility means…",
+    "a": "how easily authorised users can access the network and its data",
+    "w": [
+      "how fast the internet is",
+      "how much a firewall costs",
+      "how many bits are in a byte"
+    ],
+    "e": "Accessibility is about authorised access, not blocking everyone.",
+    "p": 41
+  },
+  {
+    "q": "What happens if there are too many restrictions?",
+    "a": "Access may become slow or difficult for authorised users",
+    "w": [
+      "Data becomes public",
+      "Security disappears",
+      "The network grows"
+    ],
+    "e": "Over-restriction harms usability.",
+    "p": 41
+  },
+  {
+    "q": "Different users should have…",
+    "a": "different access permissions",
+    "w": [
+      "exactly the same permissions",
+      "no permissions at all",
+      "one shared password"
+    ],
+    "e": "Permissions should match each user's role.",
+    "p": 41
+  },
+  {
+    "q": "The cost of security includes…",
+    "a": "money, equipment, time and maintenance",
+    "w": [
+      "only the price of computers",
+      "nothing at all",
+      "only electricity"
+    ],
+    "e": "Security has ongoing costs.",
+    "p": 41
+  },
+  {
+    "q": "More sensitive data usually needs…",
+    "a": "stronger security measures",
+    "w": [
+      "no protection",
+      "the same protection as public data",
+      "a faster printer"
+    ],
+    "e": "Sensitivity determines the level of protection.",
+    "p": 41
+  },
+  {
+    "q": "Which data is the most sensitive?",
+    "a": "A customer's credit card details",
+    "w": [
+      "A school timetable",
+      "A public poster",
+      "A website homepage"
+    ],
+    "e": "Financial data can cause serious harm if exposed.",
+    "p": 40
+  },
+  {
+    "q": "Which data is the least sensitive?",
+    "a": "A school timetable",
+    "w": [
+      "Medical records",
+      "Exam results",
+      "Credit card details"
+    ],
+    "e": "A timetable is usually public information.",
+    "p": 40
+  },
+  {
+    "q": "Which is a good example of permissions?",
+    "a": "Students view their own grades, teachers can change them",
+    "w": [
+      "Everyone can change all grades",
+      "No one can view anything",
+      "Students can change other students' grades"
+    ],
+    "e": "Access should match the user's role.",
+    "p": 41
+  },
+  {
+    "q": "A good security solution balances…",
+    "a": "accessibility, cost and security",
+    "w": [
+      "speed and colour",
+      "only cost",
+      "only accessibility"
+    ],
+    "e": "All three considerations matter.",
+    "p": 41
+  },
+  {
+    "q": "Why shouldn't all data get the same protection?",
+    "a": "Different data has different sensitivity and protection needs",
+    "w": [
+      "All data is equally secret",
+      "Security is free",
+      "Passwords are not needed"
+    ],
+    "e": "Protection should be proportional to risk.",
+    "p": 41
+  },
+  {
+    "q": "A small school with a limited budget should…",
+    "a": "choose protection appropriate to its needs and resources",
+    "w": [
+      "buy the most expensive system",
+      "use no security",
+      "publish all its data"
+    ],
+    "e": "Cost and need must be balanced.",
+    "p": 41
+  }
+]

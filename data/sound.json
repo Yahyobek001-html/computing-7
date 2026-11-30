@@ -1,0 +1,134 @@
+[
+  {
+    "q": "Natural sound is…",
+    "a": "an analogue wave",
+    "w": [
+      "a digital file",
+      "always binary",
+      "a square wave"
+    ],
+    "e": "Natural sound travels as a continuous analogue wave.",
+    "p": 34
+  },
+  {
+    "q": "Computers convert analogue sound using…",
+    "a": "sampling and quantisation",
+    "w": [
+      "compression and backup",
+      "decoding and fetching",
+      "routing and switching"
+    ],
+    "e": "Sampling and quantisation turn the wave into numbers.",
+    "p": 34
+  },
+  {
+    "q": "Sampling is…",
+    "a": "measuring the sound wave at regular intervals",
+    "w": [
+      "assigning a number to each point",
+      "playing the sound aloud",
+      "deleting background noise"
+    ],
+    "e": "Samples are taken at intervals.",
+    "p": 34
+  },
+  {
+    "q": "Quantisation is…",
+    "a": "assigning a numeric value to the sound at each sampled point",
+    "w": [
+      "measuring the wave at intervals",
+      "converting sound to text",
+      "storing sound on disk"
+    ],
+    "e": "Each sample gets a number.",
+    "p": 34
+  },
+  {
+    "q": "Digital sound is…",
+    "a": "discrete (not continuous)",
+    "w": [
+      "continuous",
+      "always analogue",
+      "a sine wave only"
+    ],
+    "e": "Digital signals are a series of separate values.",
+    "p": 35
+  },
+  {
+    "q": "Analogue sound is…",
+    "a": "continuous",
+    "w": [
+      "discrete",
+      "binary",
+      "a square wave"
+    ],
+    "e": "Analogue sound is a smooth, continuous wave.",
+    "p": 35
+  },
+  {
+    "q": "Digital sound can be represented as…",
+    "a": "square waves",
+    "w": [
+      "sine waves only",
+      "text",
+      "images"
+    ],
+    "e": "Digital signals step between values, like a square wave.",
+    "p": 35
+  },
+  {
+    "q": "Analogue sound can be represented as…",
+    "a": "sine waves",
+    "w": [
+      "square waves",
+      "binary numbers",
+      "logic gates"
+    ],
+    "e": "Analogue waves are smooth sine-like curves.",
+    "p": 35
+  },
+  {
+    "q": "Digital sound converts information into…",
+    "a": "binary form",
+    "w": [
+      "analogue form",
+      "text form",
+      "image form"
+    ],
+    "e": "Computers store digital sound as binary numbers.",
+    "p": 35
+  },
+  {
+    "q": "Analogue recording records information…",
+    "a": "as it is",
+    "w": [
+      "as binary",
+      "as square waves",
+      "after sampling"
+    ],
+    "e": "Analogue recording preserves the original waveform.",
+    "p": 35
+  },
+  {
+    "q": "Which is an analogue sound source?",
+    "a": "A vinyl record",
+    "w": [
+      "An MP3 file",
+      "A CD",
+      "A WAV file"
+    ],
+    "e": "Vinyl stores a continuous physical groove.",
+    "p": 35
+  },
+  {
+    "q": "A higher sampling rate usually…",
+    "a": "gives a more accurate digital representation",
+    "w": [
+      "makes the file smaller",
+      "removes the need for quantisation",
+      "turns sound into text"
+    ],
+    "e": "More samples capture more detail.",
+    "p": 34
+  }
+]

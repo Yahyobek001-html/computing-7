@@ -1,0 +1,123 @@
+[
+  {
+    "q": "Which function finds the smallest value?",
+    "a": "MIN",
+    "w": [
+      "MAX",
+      "COUNT",
+      "IF"
+    ],
+    "e": "MIN returns the minimum.",
+    "p": 54
+  },
+  {
+    "q": "Which function finds the largest value?",
+    "a": "MAX",
+    "w": [
+      "MIN",
+      "COUNT",
+      "IF"
+    ],
+    "e": "MAX returns the maximum.",
+    "p": 54
+  },
+  {
+    "q": "Which function counts numeric cells?",
+    "a": "COUNT",
+    "w": [
+      "SUM",
+      "MAX",
+      "IF"
+    ],
+    "e": "COUNT counts numbers in a range.",
+    "p": 54
+  },
+  {
+    "q": "The IF function is used to…",
+    "a": "return one value if a condition is true and another if it is false",
+    "w": [
+      "add numbers",
+      "find the largest value",
+      "count cells"
+    ],
+    "e": "IF chooses between two outcomes.",
+    "p": 54
+  },
+  {
+    "q": "=IF(A1>50,\"Pass\",\"Fail\") returns \"Pass\" when…",
+    "a": "A1 is greater than 50",
+    "w": [
+      "A1 is less than 50",
+      "A1 equals 50",
+      "A1 is text"
+    ],
+    "e": "The condition A1>50 must be true.",
+    "p": 54
+  },
+  {
+    "q": "=MAX(B2:B9) returns…",
+    "a": "the largest value in B2 to B9",
+    "w": [
+      "the smallest value",
+      "the number of values",
+      "the sum of the values"
+    ],
+    "e": "MAX finds the largest number.",
+    "p": 54
+  },
+  {
+    "q": "=COUNT(A1:A20) returns…",
+    "a": "the number of numeric entries in A1 to A20",
+    "w": [
+      "the sum of the numbers",
+      "the largest number",
+      "the smallest number"
+    ],
+    "e": "COUNT counts numeric cells.",
+    "p": 54
+  },
+  {
+    "q": "A spreadsheet model is used to…",
+    "a": "model real-life systems and analyse data",
+    "w": [
+      "send emails",
+      "design web pages",
+      "defragment a disk"
+    ],
+    "e": "Spreadsheets model and analyse data.",
+    "p": 54
+  },
+  {
+    "q": "A positive point of a good spreadsheet model is…",
+    "a": "it recalculates automatically when data changes",
+    "w": [
+      "it never needs correct data",
+      "it cannot make mistakes",
+      "it works without formulas"
+    ],
+    "e": "Automatic recalculation is a key strength.",
+    "p": 53
+  },
+  {
+    "q": "A negative point of a spreadsheet model is…",
+    "a": "a wrong formula or incorrect data gives wrong results",
+    "w": [
+      "it cannot store numbers",
+      "it cannot be saved",
+      "it only works offline"
+    ],
+    "e": "The output is only as good as the input.",
+    "p": 53
+  },
+  {
+    "q": "Which is a function used to analyse data in spreadsheets?",
+    "a": "COUNT",
+    "w": [
+      "HTTP",
+      "TCP/IP",
+      "GUI"
+    ],
+    "e": "COUNT is a spreadsheet function.",
+    "p": 54
+  }
+]
